@@ -8,7 +8,6 @@ I'm interested in understanding security vulnerabilities, protecting application
 
 - **Programming:** Python
 - **Databases:** SQL, PostgreSQL
-- **Backend Development:** FastAPI, REST APIs
 - **Core Concepts:** OOP, Data Structures & Algorithms, DBMS, Operating Systems, Computer Networks
 - **Data Analysis:** Pandas, Matplotlib, Seaborn
 - **Tools:** Git, GitHub
